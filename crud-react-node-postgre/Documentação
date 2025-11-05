@@ -1,0 +1,281 @@
+
+
+
+Banco Postgre 	> Tabela 	>Colunas	> ID				automatico primarykey, chave estrageira
+						> Nome 				text		
+						> Email 			email	
+						> Data de Nascimento 		date
+						> Sexo				text
+						> Ativo 			text
+						> cidade e estado 		text
+						
+Node>
+endereço local
+Comunicação com o banco
+Comunicação com o front GET e POST
+CRUD
+		
+		
+React>
+Form	> Nome 			>require
+	> Email 		>require
+	> Data de Nascimento 	>require
+	> Sexo
+	> Ativo 		>Boleano
+	> cidade e estado com API
+	
+Tabela	> Colunas	> Nome
+			> Email
+			> Data de Nascimento
+			> Sexo
+			> Ativo
+			> cidade e estado com API 
+			Botões 	> Editar pelo ID
+				> Excluir pelo ID
+
+
+ñ sei	Limpar campos input
+ok	require nos campos do backend
+	CSS da home			
+	flash messages	
+	hook useRef				
+				
+React > 	assets > aquivos estáticos, logo, css
+		components > podem ser reutilizados, aproveitar componentes em outras paginas
+		context > criar varios contextos, ex: footer, navbar, autenticação de usuário caso o usuario esteja logado o contexto mostra o botão de logout utilizando com context e hook.
+		hooks > criar flash messages
+		utils > uma pasta para guarda aplicações (código) que são usadas várias vezes mais n tem um lugar fixo.
+						
+
+
+
+desen5-pc@desen5pc-Inspiron-3501:~$ psql
+psql: error: connection to server on socket "/var/run/postgresql/.s.PGSQL.5432" failed: FATAL:  role "desen5-pc" does not exist
+desen5-pc@desen5pc-Inspiron-3501:~$ psql -h localhost -U postgres -W -d postgres
+Password: 
+psql (12.12 (Ubuntu 12.12-1.pgdg22.04+1))
+SSL connection (protocol: TLSv1.3, cipher: TLS_AES_256_GCM_SHA384, bits: 256, compression: off)
+Type "help" for help.
+
+postgres=# \q
+desen5-pc@desen5pc-Inspiron-3501:~$ sudo service postgresql restart
+[sudo] password for desen5-pc: 
+desen5-pc@desen5pc-Inspiron-3501:~$ psql
+psql: error: connection to server on socket "/var/run/postgresql/.s.PGSQL.5432" failed: FATAL:  role "desen5-pc" does not exist
+desen5-pc@desen5pc-Inspiron-3501:~$ psql -h localhost -U Desen5-PC -W -d postgres
+Password: 
+psql (12.12 (Ubuntu 12.12-1.pgdg22.04+1))
+SSL connection (protocol: TLSv1.3, cipher: TLS_AES_256_GCM_SHA384, bits: 256, compression: off)
+Type "help" for help.
+
+postgres=> \q
+desen5-pc@desen5pc-Inspiron-3501:~$ psql -h localhost -U desen5-pc -W -d postgres
+Password: 
+psql: error: connection to server at "localhost" (127.0.0.1), port 5432 failed: FATAL:  password authentication failed for user "desen5-pc"
+connection to server at "localhost" (127.0.0.1), port 5432 failed: FATAL:  password authentication failed for user "desen5-pc"
+desen5-pc@desen5pc-Inspiron-3501:~$ psql -h localhost -U desen5-pc -W -d postgres
+Password: 
+psql: error: connection to server at "localhost" (127.0.0.1), port 5432 failed: FATAL:  password authentication failed for user "desen5-pc"
+connection to server at "localhost" (127.0.0.1), port 5432 failed: FATAL:  password authentication failed for user "desen5-pc"
+desen5-pc@desen5pc-Inspiron-3501:~$ psql -h localhost -U Desen5-PC -W -d postgres
+Password: 
+psql (12.12 (Ubuntu 12.12-1.pgdg22.04+1))
+SSL connection (protocol: TLSv1.3, cipher: TLS_AES_256_GCM_SHA384, bits: 256, compression: off)
+Type "help" for help.
+
+postgres=> CREATE USER desen5-pc WITH PASSWORD '@dalmark';
+ERROR:  syntax error at or near "-"
+LINE 1: CREATE USER desen5-pc WITH PASSWORD '@dalmark';
+                          ^
+postgres=> CREATE USER "desen5-pc" WITH PASSWORD '@dalmark';
+ERROR:  permission denied to create role
+postgres=> \q
+desen5-pc@desen5pc-Inspiron-3501:~$ psql -h localhost -U postgres -W -d postgres
+Password: 
+psql (12.12 (Ubuntu 12.12-1.pgdg22.04+1))
+SSL connection (protocol: TLSv1.3, cipher: TLS_AES_256_GCM_SHA384, bits: 256, compression: off)
+Type "help" for help.
+
+postgres=# CREATE USER "desen5-pc" WITH PASSWORD '@dalmark';
+CREATE ROLE
+postgres=# \q
+desen5-pc@desen5pc-Inspiron-3501:~$ psql
+psql: error: connection to server on socket "/var/run/postgresql/.s.PGSQL.5432" failed: FATAL:  database "desen5-pc" does not exist
+desen5-pc@desen5pc-Inspiron-3501:~$ psql -h localhost -U postgres -W -d postgres
+Password: 
+psql: error: connection to server at "localhost" (127.0.0.1), port 5432 failed: fe_sendauth: no password supplied
+desen5-pc@desen5pc-Inspiron-3501:~$ psql -h localhost -U postgres -W -d postgres
+Password: 
+psql (12.12 (Ubuntu 12.12-1.pgdg22.04+1))
+SSL connection (protocol: TLSv1.3, cipher: TLS_AES_256_GCM_SHA384, bits: 256, compression: off)
+Type "help" for help.
+
+postgres=# -p
+postgres-# -h
+postgres-# psql
+postgres-# \q
+desen5-pc@desen5pc-Inspiron-3501:~$ psql -p
+/usr/lib/postgresql/12/bin/psql: option requires an argument -- 'p'
+Try "psql --help" for more information.
+desen5-pc@desen5pc-Inspiron-3501:~$ psql --p
+/usr/lib/postgresql/12/bin/psql: option '--p' is ambiguous; possibilities: '--port' '--pset' '--password'
+Try "psql --help" for more information.
+desen5-pc@desen5pc-Inspiron-3501:~$ psql --port
+/usr/lib/postgresql/12/bin/psql: option '--port' requires an argument
+Try "psql --help" for more information.
+desen5-pc@desen5pc-Inspiron-3501:~$ psql --help
+psql is the PostgreSQL interactive terminal.
+
+Usage:
+  psql [OPTION]... [DBNAME [USERNAME]]
+
+General options:
+  -c, --command=COMMAND    run only single command (SQL or internal) and exit
+  -d, --dbname=DBNAME      database name to connect to (default: "desen5-pc")
+  -f, --file=FILENAME      execute commands from file, then exit
+  -l, --list               list available databases, then exit
+  -v, --set=, --variable=NAME=VALUE
+                           set psql variable NAME to VALUE
+                           (e.g., -v ON_ERROR_STOP=1)
+  -V, --version            output version information, then exit
+  -X, --no-psqlrc          do not read startup file (~/.psqlrc)
+  -1 ("one"), --single-transaction
+                           execute as a single transaction (if non-interactive)
+  -?, --help[=options]     show this help, then exit
+      --help=commands      list backslash commands, then exit
+      --help=variables     list special variables, then exit
+
+Input and output options:
+  -a, --echo-all           echo all input from script
+  -b, --echo-errors        echo failed commands
+  -e, --echo-queries       echo commands sent to server
+  -E, --echo-hidden        display queries that internal commands generate
+  -L, --log-file=FILENAME  send session log to file
+  -n, --no-readline        disable enhanced command line editing (readline)
+  -o, --output=FILENAME    send query results to file (or |pipe)
+  -q, --quiet              run quietly (no messages, only query output)
+  -s, --single-step        single-step mode (confirm each query)
+  -S, --single-line        single-line mode (end of line terminates SQL command)
+
+Output format options:
+  -A, --no-align           unaligned table output mode
+      --csv                CSV (Comma-Separated Values) table output mode
+  -F, --field-separator=STRING
+                           field separator for unaligned output (default: "|")
+  -H, --html               HTML table output mode
+  -P, --pset=VAR[=ARG]     set printing option VAR to ARG (see \pset command)
+  -R, --record-separator=STRING
+                           record separator for unaligned output (default: newline)
+  -t, --tuples-only        print rows only
+  -T, --table-attr=TEXT    set HTML table tag attributes (e.g., width, border)
+  -x, --expanded           turn on expanded table output
+  -z, --field-separator-zero
+                           set field separator for unaligned output to zero byte
+  -0, --record-separator-zero
+                           set record separator for unaligned output to zero byte
+
+Connection options:
+  -h, --host=HOSTNAME      database server host or socket directory (default: "/var/run/postgresql")
+  -p, --port=PORT          database server port (default: "5432")
+  -U, --username=USERNAME  database user name (default: "desen5-pc")
+  -w, --no-password        never prompt for password
+  -W, --password           force password prompt (should happen automatically)
+
+For more information, type "\?" (for internal commands) or "\help" (for SQL
+commands) from within psql, or consult the psql section in the PostgreSQL
+documentation.
+
+Report bugs to <pgsql-bugs@lists.postgresql.org>.
+desen5-pc@desen5pc-Inspiron-3501:~$ psql -h localhost -U postgres -W -d postgres
+Password: 
+psql (12.12 (Ubuntu 12.12-1.pgdg22.04+1))
+SSL connection (protocol: TLSv1.3, cipher: TLS_AES_256_GCM_SHA384, bits: 256, compression: off)
+Type "help" for help.
+
+postgres=# \conninfo
+You are connected to database "postgres" as user "postgres" on host "localhost" (address "127.0.0.1") at port "5432".
+SSL connection (protocol: TLSv1.3, cipher: TLS_AES_256_GCM_SHA384, bits: 256, compression: off)
+postgres=# CREATE ROLE me WITH LOGIN PASSWORD 'password';
+CREATE ROLE
+postgres=# ALTER ROLE me CREATEDB;
+ALTER ROLE
+postgres=# \du
+                                   List of roles
+ Role name |                         Attributes                         | Member of 
+-----------+------------------------------------------------------------+-----------
+ Desen5-PC |                                                            | {}
+ desen5-pc |                                                            | {}
+ me        | Create DB                                                  | {}
+ postgres  | Superuser, Create role, Create DB, Replication, Bypass RLS | {}
+
+postgres=# \q
+desen5-pc@desen5pc-Inspiron-3501:~$ psql - d postgres - U me
+psql: warning: extra command-line argument "postgres" ignored
+psql: warning: extra command-line argument "-" ignored
+psql: warning: extra command-line argument "U" ignored
+psql: warning: extra command-line argument "me" ignored
+psql: error: connection to server on socket "/var/run/postgresql/.s.PGSQL.5432" failed: FATAL:  Peer authentication failed for user "d"
+desen5-pc@desen5pc-Inspiron-3501:~$ psql -h localhost -U me -W -d postgres
+Password: 
+psql (12.12 (Ubuntu 12.12-1.pgdg22.04+1))
+SSL connection (protocol: TLSv1.3, cipher: TLS_AES_256_GCM_SHA384, bits: 256, compression: off)
+Type "help" for help.
+
+postgres=> CREATE DATABASE api;
+CREATE DATABASE
+postgres=> \list
+                                  List of databases
+   Name    |  Owner   | Encoding |   Collate   |    Ctype    |   Access privileges   
+-----------+----------+----------+-------------+-------------+-----------------------
+ api       | me       | UTF8     | en_US.UTF-8 | en_US.UTF-8 | 
+ crud      | postgres | UTF8     | en_US.UTF-8 | en_US.UTF-8 | 
+ postgres  | postgres | UTF8     | en_US.UTF-8 | en_US.UTF-8 | 
+ template0 | postgres | UTF8     | en_US.UTF-8 | en_US.UTF-8 | =c/postgres          +
+           |          |          |             |             | postgres=CTc/postgres
+ template1 | postgres | UTF8     | en_US.UTF-8 | en_US.UTF-8 | =c/postgres          +
+           |          |          |             |             | postgres=CTc/postgres
+(5 rows)
+
+postgres=> \c api
+Password: 
+connection to server at "localhost" (127.0.0.1), port 5432 failed: FATAL:  password authentication failed for user "me"
+connection to server at "localhost" (127.0.0.1), port 5432 failed: FATAL:  password authentication failed for user "me"
+Previous connection kept
+postgres=> \c api
+Password: 
+SSL connection (protocol: TLSv1.3, cipher: TLS_AES_256_GCM_SHA384, bits: 256, compression: off)
+You are now connected to database "api" as user "me".
+api=> CREATE TABLE USERS (
+ id SERIAL PRIMARY KEY,
+ nm_users varchar(60) null,
+ email varchar(60) null,
+ dt_b_day date NULL,
+ gender varchar(60) null,
+ ative varchar(60) null,
+ city varchar(60) null,
+ state varchar(60) null
+);
+CREATE TABLE
+api=> insert into USERS (nm_users, email, dt_b_day, gender, ative, city, state) values ('Mat','mat@sadsad.com', '03/02/1993', 'male', 'sim', 'joinville', 'Santa Catarina');
+INSERT 0 1
+api=> select * from users
+api-> select * from USERS
+api-> SELECT * FROM users;
+ERROR:  syntax error at or near "select"
+LINE 2: select * from USERS
+        ^
+api=> SELECT * FROM users;                                                                                                  id | nm_users |     email      |  dt_b_day  | gender | ative |   city    |     state      
+----+----------+----------------+------------+--------+-------+-----------+----------------
+  1 | Mat      | mat@sadsad.com | 1993-02-03 | male   | sim   | joinville | Santa Catarina
+(1 row)
+
+api=> SELECT * FROM users;
+ id | nm_users |     email      |  dt_b_day  | gender | ative |   city    |     state      
+----+----------+----------------+------------+--------+-------+-----------+----------------
+  1 | Mat      | mat@sadsad.com | 1993-02-03 | male   | sim   | joinville | Santa Catarina
+(1 row)
+
+api=> mkdir node-api-postgres
+api-> mkdir node-api-postgres
+api-> cd node-api-postgres
+	

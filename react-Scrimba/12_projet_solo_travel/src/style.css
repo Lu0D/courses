@@ -1,0 +1,128 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  width: 550px;
+  height: 704px;
+  margin: 0;
+  font-family: "Poppins", sans-serif;
+}
+
+nav {
+  width: 550px;
+  height: 55px;
+  display: flex;
+  background-color: #f55a5a;
+}
+nav img {
+  color: white;
+  font: bold;
+  font-family: "Inter";
+  padding: 15px;
+  text-align: center;
+  margin-left: 180px;
+}
+
+nav label {
+  color: white;
+  font-family: "Inter";
+  padding-top: 18px;
+}
+
+section {
+  padding: 20px;
+}
+
+/* .cards-list {
+  flex-wrap: nowrap;
+  gap: 20px;
+  overflow-x: auto;
+} */
+
+.card {
+  width: 510px;
+  height: 168px;
+  top: 63px;
+  font-size: 12px;
+  display: flex;
+  border-bottom: 1px solid #dadada;
+  padding-top: 12px;
+  padding-left: 15px;
+}
+
+.card--image {
+  width: 125px;
+  height: 168px;
+  top: 63px;
+  border-radius: 5px;
+  padding-right: 15px;
+  padding-bottom: 25px;
+}
+
+/* ADD */
+.card--title {
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.card--star {
+  height: 14px;
+  padding: 2.3px;
+}
+
+.card--description {
+  font-family: "Inter";
+  font-size: 10.24px;
+  color: #3a282f;
+}
+
+.card--location {
+  width: 40px;
+  height: 10px;
+  font-family: "Inter";
+  font-style: normal;
+  font-weight: 400;
+  font-size: 10.24px;
+  line-height: 12px;
+  letter-spacing: 0.17em;
+  color: #2b283a;
+  padding-right: 5px;
+}
+
+.card--maps {
+  width: 170px;
+  height: 13px;
+  left: 168px;
+  top: 82px;
+  font-family: "Inter";
+  font-style: normal;
+  font-weight: 400;
+  font-size: 10.24px;
+  line-height: 12px;
+  text-decoration-line: underline;
+  color: #918e9b;
+}
+
+.card--IMM {
+  display: flex;
+  text-align: center;
+  margin-top: 10px;
+}
+
+.card--stats p {
+  font-family: "Inter";
+  font-weight: 700;
+  font-size: 25px;
+  color: #2b283a;
+  margin-top: 5px;
+  margin-bottom: 10px;
+}
+.card--date {
+  font-family: "Inter";
+  font-style: normal;
+  font-weight: 700;
+  font-size: 10.24px;
+  line-height: 12px;
+  color: #2b283a;
+}

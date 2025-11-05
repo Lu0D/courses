@@ -1,0 +1,104 @@
+h2 {
+  text-align: left;
+  padding-top: 0.3em;
+  margin-left: 10%;
+}
+
+button {
+  text-align: center;
+  width: 7%;
+  height: 30px;
+  border-radius: 4px;
+  margin-left: 23%;
+  margin-top: 20px;
+  margin-bottom: 20px;
+}
+
+form {
+  margin-left: 3%;
+}
+
+input {
+  margin-left: 2px;
+  border-radius: 7px;
+}
+
+input[type="text"] {
+  width: 50%;
+}
+
+input[type="email"] {
+  width: 50%;
+}
+
+input[type="text"],
+[type="email"],
+[type="date"] {
+  flex: none;
+}
+
+label {
+  align-items: center;
+}
+
+form {
+  border: 2px solid rgb(194, 194, 194);
+  border-radius: 10px;
+}
+
+/* Tabela */
+
+div th {
+  padding-top: 2em;
+  padding-left: 3em;
+  padding-right: 1em;
+}
+
+table {
+  margin-top: 15px;
+  width: 100%;
+  text-align: center;
+  overflow: hidden;
+  border-collapse: separate;
+  border: 2px solid rgb(185, 185, 185);
+  border-radius: 5px;
+}
+
+table td {
+  color: #aaa;
+  background-color: white;
+  padding: 5px;
+  border: 1px solid #ddd;
+}
+
+table th {
+  color: rgb(0, 0, 0);
+  font-weight: normal;
+  text-align: center;
+  padding: 5px;
+  font-size: 12px;
+}
+
+table h6 {
+  padding-top: 1em;
+}
+
+/* .buttongreen {
+  width: 60px;
+  border-radius: 5px;
+  color: white;
+  width: 70px;
+  margin-left: 60%;
+  background: #64b240;
+  font-weight: bold;
+}
+
+.buttonred {
+  width: 60px;
+  border-radius: 5px;
+  color: white;
+  width: 70px;
+  margin-left: 60%;
+  background: #e41414;
+  font-weight: bold;
+} */
